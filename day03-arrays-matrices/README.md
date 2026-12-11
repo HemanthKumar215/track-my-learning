@@ -12,7 +12,7 @@ Starts with a **revision test**: problems solved before Day 1, re-solved from me
 | **Mon 16 – Tue 17 Nov** | Revision: LC 121 brute force (from memory) → one pass with minPrice | 1 |
 | **Tue 17 Nov** | Revision: LC 169 Majority Element (Boyer–Moore voting) | 1 |
 | **Thu 19 Nov** | Revision: LC 53 Maximum Subarray: brute force → Kadane (table trace, then code); started Second Largest | 1 |
-| **Fri 11 Dec** | Second Largest Element (two passes); also reviewed my MSC test questions | 1 |
+| **Fri 11 Dec** | Second Largest Element (two passes); also reviewed my MSC test questions; LC 26 Remove Duplicates | 2 |
 
 ## What I learned
 - **Write index:** one pointer reads every element, another (`index`) writes only the ones you keep. Everything after `index` is leftover and gets overwritten.
@@ -21,6 +21,7 @@ Starts with a **revision test**: problems solved before Day 1, re-solved from me
 - **Boyer–Moore voting** (LC 169): `count == 0` → new candidate (check this FIRST); same → +1, different → −1. Works with any number of different values when a majority (> n/2) is guaranteed.
 - **Kadane** (LC 53): a negative running sum never helps the future, so reset it to 0. Update `best` before the reset, and start `best` at `nums[0]` for all-negative arrays.
 - **Second largest** (two passes): find max, then the biggest value `< max`. Start `second` at the "not found" answer (−1). Watch for `if (...);`: a semicolon after `if` makes an empty if.
+- **Write index again** (LC 26): in a sorted array, keep `nums[i]` only when it differs from `nums[i-1]`.
 - **Size of things:** array `arr.length`, String `s.length()`, ArrayList `list.size()`.
 
 ## Problems
@@ -32,3 +33,4 @@ Starts with a **revision test**: problems solved before Day 1, re-solved from me
 | Mon 16 – Tue 17 Nov | LC 121 Best Time to Buy and Sell Stock (revision) | Easy | [LC0121_BestTimeToBuySellStock.java](leetcode/LC0121_BestTimeToBuySellStock.java) |
 | Tue 17 Nov | LC 169 Majority Element (revision) | Easy | [LC0169_MajorityElement.java](leetcode/LC0169_MajorityElement.java) |
 | Tue 17 – Thu 19 Nov | LC 53 Maximum Subarray (revision) | Medium | [LC0053_MaximumSubarray.java](leetcode/LC0053_MaximumSubarray.java) |
+| Fri 11 Dec | LC 26 Remove Duplicates from Sorted Array | Easy | [LC0026_RemoveDuplicates.java](leetcode/LC0026_RemoveDuplicates.java) |
