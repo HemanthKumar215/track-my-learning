@@ -10,7 +10,7 @@ Every solution file starts with the **question**, examples, my **approach**, **t
 |---|---|---|---|---|---|---|
 | 01 | [Java Essentials & Big-O](day01-java-essentials-bigo) | 8–11 Nov 2026 | 3 (of 4 calendar days) | 4 | 7 | ✅ Done |
 | 02 | [Math & Number Logic + Bits](day02-math-number-logic) | 11–16 Nov 2026 | 5 (of 6 calendar days) | 7 | 7 | ✅ Done |
-| 03 | [Arrays & Matrices](day03-arrays-matrices) | 16 Nov 2026 – | 3 so far | 0 | 4 | ⏳ In progress |
+| 03 | [Arrays & Matrices](day03-arrays-matrices) | 16 Nov 2026 – | 4 so far | 1 | 4 | ⏳ In progress |
 | 04 | Strings & StringBuilder | | | | | |
 | 05 | Hashing (HashMap / HashSet) | | | | | |
 | 06 | Two Pointers, Sliding Window, Prefix Sums | | | | | |
